@@ -18,4 +18,5 @@ This project explores the hypothesis that simple agents evolved using microbial 
 * Addressed real-world embodiment challenges such as sensor noise, hardware asymmetries, and directional sensory constraints, by adapting training conditions and motor bias strategies.
 * Explored and critically analysed foundational principles of embodied cognition, active perception, and sensorimotor intelligence, highlighting how emergent behaviour arises from agent–environment interactions rather than internal complexity.
 
-![Uploading image.png…]()
+<img width="519" height="390" alt="image" src="https://github.com/user-attachments/assets/440962d9-f423-49b6-9a2f-229f87d537cf" />
+

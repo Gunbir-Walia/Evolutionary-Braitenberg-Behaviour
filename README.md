@@ -18,12 +18,4 @@ This project explores the hypothesis that simple agents evolved using microbial 
 * Addressed real-world embodiment challenges such as sensor noise, hardware asymmetries, and directional sensory constraints, by adapting training conditions and motor bias strategies.
 * Explored and critically analysed foundational principles of embodied cognition, active perception, and sensorimotor intelligence, highlighting how emergent behaviour arises from agent–environment interactions rather than internal complexity.
 
-## Behaviours explored
-1) Aggressor
-
-<img width="546" height="413" alt="image" src="https://github.com/user-attachments/assets/a83d18cd-a79a-4f5d-bb17-6fcb4a69ea5f" />
-
-
-3) Coward
-
-<img width="543" height="413" alt="image" src="https://github.com/user-attachments/assets/b50938b4-92b9-43a2-b016-3832fbb743b6" />
+![Uploading image.png…]()
